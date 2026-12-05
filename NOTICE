@@ -1,0 +1,9 @@
+pauta
+Copyright (c) 2026 manoagois. Licença MIT (ver LICENSE).
+
+Terceiros incluídos:
+- vendor/claude-drawing: cópia de github.com/cloveric/claude-drawing-skill (MIT, ver vendor/claude-drawing/LICENSE).
+- pauta/hyperframes: blocos torn-paper-rip e ink-bleed-reveal do registro HyperFrames (Apache-2.0, ver pauta/hyperframes/LICENSE-hyperframes).
+- fontes/: Cormorant Garamond e Inter, SIL Open Font License 1.1 (ver fontes/OFL-*.txt).
+- Checklist de texto adaptado de github.com/sergebulaev/instagram-skills (MIT); estrutura da estratégia adaptada de github.com/blacktwist/social-media-skills (MIT).
+- O cliente "Casa Ateliê" em clientes/exemplo é fictício.

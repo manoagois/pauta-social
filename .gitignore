@@ -1,0 +1,6 @@
+saida/
+.venv/
+__pycache__/
+*.pyc
+.superpowers/
+.pytest_cache/
