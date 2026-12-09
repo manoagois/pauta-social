@@ -1,10 +1,4 @@
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/pauta-dark.jpg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/pauta-light.jpg">
-    <img alt="Pauta" src="assets/pauta-light.jpg" width="100%">
-  </picture>
-</p>
+<p align="center"><img alt="Pauta: o mês de social media inteiro planejado" src="assets/banner.jpg" width="100%"></p>
 
 # Pauta
 
