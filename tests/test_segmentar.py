@@ -53,8 +53,8 @@ def test_fundo_escuro_rejeitado(tmp_path):
         segmentar(img_fundo_escuro(tmp_path))
 
 
-def test_mole_real():
-    s = segmentar(FIX / "mole.jpg")
+def test_poltrona_real():
+    s = segmentar(FIX / "poltrona.jpg")
     assert 0.25 < s.sil.mean() < 0.35 and len(s.materiais) == 2
     couro = max(s.cores, key=lambda k: s.materiais[k].sum())
     r, g, b = s.cores[couro]

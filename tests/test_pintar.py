@@ -12,8 +12,8 @@ CAIXA = (100, 620, 980, 1270)
 
 
 @pytest.fixture(scope="module")
-def mole():
-    return segmentar(FIX / "mole.jpg")
+def mole():  # poltrona sintética (tests/fixtures/poltrona.jpg)
+    return segmentar(FIX / "poltrona.jpg")
 
 
 @pytest.mark.parametrize("estilo", ["aquarela", "pen_wash", "linha_continua", "blueprint"])
